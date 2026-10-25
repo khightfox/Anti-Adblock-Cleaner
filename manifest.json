@@ -1,0 +1,70 @@
+{
+  "manifest_version": 3,
+  "name": "Anti-Adblock Cleaner 2.0",
+  "version": "2.4.0",
+  "description": "Pembersih notifikasi anti-adblock pembedahan dengan perisai iklan pintar (Brave Shield) & pintasan ralat 232001 untuk Quetta Browser (Menyokong kurakura21.net, bokeppemersatu.net, luluvdo, dsb.).",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "Anti-Adblock Cleaner 2.0"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "incognito": "spanning",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.kurakura21.net/*",
+    "*://*.bokeppemersatu.net/*",
+    "*://*.pemersatu.store/*",
+    "*://*.pemersatu.fun/*",
+    "*://*.pemersatufun.com/*",
+    "*://*.luluvdo.com/*",
+    "*://*.lulustream.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.kurakura21.net/*",
+        "*://*.bokeppemersatu.net/*",
+        "*://*.pemersatu.store/*",
+        "*://*.pemersatu.fun/*",
+        "*://*.pemersatufun.com/*",
+        "*://*.luluvdo.com/*",
+        "*://*.lulustream.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "injected.js"
+      ],
+      "matches": [
+        "*://*.kurakura21.net/*",
+        "*://*.bokeppemersatu.net/*",
+        "*://*.pemersatu.store/*",
+        "*://*.pemersatu.fun/*",
+        "*://*.pemersatufun.com/*",
+        "*://*.luluvdo.com/*",
+        "*://*.lulustream.com/*"
+      ]
+    }
+  ]
+}

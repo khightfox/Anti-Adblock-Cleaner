@@ -1,0 +1,18 @@
+{
+  "name": "anti-adblock-cleaner-2.0",
+  "version": "2.0.0",
+  "description": "Anti-Adblock Cleaner 2.0 untuk Quetta Browser pada Android",
+  "main": "background.js",
+  "scripts": {
+    "test": "node --test tests/test_cases.test.js",
+    "test:verbose": "node tests/run_all_tests.js"
+  },
+  "keywords": [
+    "browser-extension",
+    "anti-adblock",
+    "quetta-browser",
+    "android"
+  ],
+  "author": "KnightFox",
+  "license": "MIT"
+}
