@@ -122,9 +122,8 @@ Anti-Adblock-Cleaner/
 │   ├── test_cases.test.js     # 15 senario ujian mandatori komprehensif
 │   └── run_all_tests.js       # Skrip pelaksana ujian pantas CLI
 ├── README.md                  # Dokumentasi rasmi projek (Bahasa Melayu)
-├── TEST_PLAN.md               # Pelan ujian fizikal pada peranti tablet Android
-├── BUG_REPORT.md              # Laporan analisis punca pepijat & penyelesaian
-└── CHANGELOG.md               # Rekod sejarah kemas kini setiap versi
+├── CHANGELOG.md               # Rekod sejarah kemas kini setiap versi
+└── LICENSE                    # Lesen MIT
 ```
 
 ---
